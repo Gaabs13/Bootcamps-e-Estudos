@@ -1,0 +1,21 @@
+.cartActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 10px;
+}
+
+.addButton {
+  white-space: nowrap;
+}
+
+.removeButton {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .cartActions {
+    justify-content: flex-start;
+  }
+}

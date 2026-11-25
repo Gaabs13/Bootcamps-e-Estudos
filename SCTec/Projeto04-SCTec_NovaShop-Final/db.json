@@ -1,0 +1,164 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Fone Bluetooth Pulse",
+      "descricao": "Som imersivo, design leve e bateria para acompanhar sua rotina.",
+      "preco": 199.9,
+      "categoria": "Áudio",
+      "imagem": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85",
+      "estoque": 12,
+      "perfis": ["everyday"]
+    },
+    {
+      "id": 2,
+      "nome": "Teclado Mecânico Atlas",
+      "descricao": "Teclas precisas e construção robusta para trabalho e jogos.",
+      "preco": 349.9,
+      "categoria": "Acessórios",
+      "imagem": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85",
+      "estoque": 8,
+      "perfis": ["gamer"]
+    },
+    {
+      "id": 3,
+      "nome": "Mouse Sem Fio Orbit",
+      "descricao": "Precisão e conforto em um formato compacto para todos os dias.",
+      "preco": 129.9,
+      "categoria": "Acessórios",
+      "imagem": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=85",
+      "estoque": 15,
+      "perfis": ["gamer"]
+    },
+    {
+      "id": 4,
+      "nome": "Smartwatch Flow",
+      "descricao": "Acompanhe suas atividades e notificações com praticidade.",
+      "preco": 499.9,
+      "categoria": "Wearables",
+      "imagem": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85",
+      "estoque": 6,
+      "perfis": ["everyday"]
+    },
+    {
+      "id": 5,
+      "nome": "Câmera Instantânea Mini",
+      "descricao": "Registre momentos especiais e revele suas fotos na hora.",
+      "preco": 629.9,
+      "categoria": "Fotografia",
+      "imagem": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85",
+      "estoque": 5,
+      "perfis": ["everyday"]
+    },
+    {
+      "id": 6,
+      "nome": "Smartphone Nova X",
+      "descricao": "Tela vibrante, câmeras versáteis e desempenho para o seu dia.",
+      "preco": 1899.9,
+      "categoria": "Dispositivos",
+      "imagem": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85",
+      "estoque": 7,
+      "perfis": ["everyday"]
+    },
+    {
+      "id": 7,
+      "nome": "Notebook Air 14",
+      "descricao": "Leve e eficiente, ideal para criar e trabalhar de qualquer lugar.",
+      "preco": 4299.9,
+      "categoria": "Dispositivos",
+      "imagem": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85",
+      "estoque": 4,
+      "perfis": ["corporate"]
+    },
+    {
+      "id": 8,
+      "nome": "Tablet Canvas",
+      "descricao": "Uma tela ampla para leitura, estudos, desenho e entretenimento.",
+      "preco": 1599.9,
+      "categoria": "Dispositivos",
+      "imagem": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=900&q=85",
+      "estoque": 9,
+      "perfis": ["corporate"]
+    },
+    {
+      "id": 9,
+      "nome": "Caixa de Som Wave",
+      "descricao": "Áudio envolvente e portátil para levar sua música com você.",
+      "preco": 279.9,
+      "categoria": "Áudio",
+      "imagem": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=85",
+      "estoque": 11,
+      "perfis": ["everyday"]
+    },
+    {
+      "id": 10,
+      "nome": "Headset Studio",
+      "descricao": "Conforto prolongado e comunicação clara em chamadas e jogos.",
+      "preco": 389.9,
+      "categoria": "Áudio",
+      "imagem": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=900&q=85",
+      "estoque": 10,
+      "perfis": ["gamer"]
+    },
+    {
+      "id": 11,
+      "nome": "Teclado Compacto Key",
+      "descricao": "Formato compacto com conexão sem fio e teclas silenciosas.",
+      "preco": 219.9,
+      "categoria": "Acessórios",
+      "imagem": "https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=900&q=85",
+      "estoque": 13,
+      "perfis": ["corporate"]
+    },
+    {
+      "id": 12,
+      "nome": "Relógio Smart Tempo",
+      "descricao": "Design minimalista com recursos inteligentes para sua rotina.",
+      "preco": 579.9,
+      "categoria": "Wearables",
+      "imagem": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85",
+      "estoque": 3,
+      "perfis": ["everyday"]
+    },
+    {
+      "id": 13,
+      "nome": "Monitor Gamer Vortex 24",
+      "descricao": "Tela ampla e fluida para acompanhar cada detalhe das suas partidas.",
+      "preco": 1099.9,
+      "categoria": "Dispositivos",
+      "imagem": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=85",
+      "estoque": 7,
+      "perfis": ["gamer"]
+    },
+    {
+      "id": 14,
+      "nome": "Cadeira Gamer Vector",
+      "descricao": "Apoio ergonômico e conforto para longas sessões de jogo.",
+      "preco": 1499.9,
+      "categoria": "Acessórios",
+      "imagem": "https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=900&q=85",
+      "estoque": 5,
+      "perfis": ["gamer"]
+    },
+    {
+      "id": 15,
+      "nome": "Webcam Pro Meet",
+      "descricao": "Imagem nítida e enquadramento prático para reuniões e apresentações.",
+      "preco": 429.9,
+      "categoria": "Acessórios",
+      "imagem": "https://images.unsplash.com/photo-1588508065123-287b28e013da?auto=format&fit=crop&w=900&q=85",
+      "estoque": 9,
+      "perfis": ["corporate"]
+    },
+    {
+      "id": 16,
+      "nome": "Hub USB-C Connect",
+      "descricao": "Conecte periféricos e amplie as possibilidades da sua estação de trabalho.",
+      "preco": 249.9,
+      "categoria": "Acessórios",
+      "imagem": "https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=900&q=85",
+      "estoque": 14,
+      "perfis": ["corporate"]
+    }
+  ]
+}
