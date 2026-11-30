@@ -9,12 +9,14 @@ import { ReportSection } from './components/ReportSection';
 import { TechnicalReportView } from './components/TechnicalReportView';
 import { VideoSection } from './components/VideoSection';
 import { GlobalIndex } from './components/GlobalIndex';
+import { QuizSection } from './components/QuizSection';
 
 export function App() {
   const [isTerminalOpen, setIsTerminalOpen] = useState(false);
   const [hasStarted, setHasStarted] = useState(false);
   const [currentStep, setCurrentStep] = useState(1);
   const [isReportOpen, setIsReportOpen] = useState(false);
+  const [isQuizOpen, setIsQuizOpen] = useState(false);
 
   useEffect(() => {
     const revealElements = document.querySelectorAll<HTMLElement>('[data-reveal]');
@@ -93,6 +95,26 @@ export function App() {
     },
     [scrollToElement]
   );
+
+  const handleOpenQuiz = () => {
+    setIsQuizOpen(true);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleReturnToCase = () => {
+    setIsQuizOpen(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  if (isQuizOpen) {
+    return (
+      <div className="page-shell quiz-page">
+        <main>
+          <QuizSection onReturnToCase={handleReturnToCase} />
+        </main>
+      </div>
+    );
+  }
 
   return (
     <div className="page-shell">
@@ -175,6 +197,25 @@ export function App() {
         />
 
         <ReportSection onOpenReport={() => setIsReportOpen(true)} />
+
+        <section className="quiz-cta-section" aria-labelledby="quiz-cta-title">
+          <div className="container quiz-cta-content">
+            <span className="section-kicker">PRÓXIMO PASSO</span>
+            <h2 id="quiz-cta-title" className="section-title">
+              Quer testar o que aprendeu?
+            </h2>
+            <p className="section-subtitle">
+              Responda ao quiz técnico sobre o case e confira seu resultado.
+            </p>
+            <button
+              type="button"
+              className="quiz-cta-button"
+              onClick={handleOpenQuiz}
+            >
+              Teste Seus Conhecimentos!
+            </button>
+          </div>
+        </section>
       </main>
 
       <footer className="footer-block no-print">
