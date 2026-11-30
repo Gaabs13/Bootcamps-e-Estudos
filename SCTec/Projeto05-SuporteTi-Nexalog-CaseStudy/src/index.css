@@ -1560,6 +1560,16 @@ button {
     grid-template-columns: 1fr;
   }
 
+  .hero-grid,
+  .terminal-body-grid,
+  .video-layout,
+  .report-layout,
+  .report-content,
+  .terminal-shell,
+  .report-section-card {
+    min-width: 0;
+  }
+
   .dialogue-pane {
     border-right: none;
     border-bottom: 1px solid var(--border-subtle);
@@ -1575,33 +1585,281 @@ button {
   }
 
   .video-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .report-layout {
+    gap: 24px;
+    padding: 24px 20px 72px;
+  }
+
+  .report-toc {
+    max-height: 260px;
+  }
+
+  .report-section-card {
+    padding: 22px;
   }
 }
 
 @media (max-width: 600px) {
   .section-block,
   .hero-section {
-    padding: 56px 0;
+    padding: 48px 0;
   }
 
   .container {
     padding: 0 16px;
   }
 
-  .terminal-topbar,
-  .terminal-footer,
+  .top-bar-inner {
+    min-height: 60px;
+  }
+
+  .section-kicker {
+    justify-content: center;
+    max-width: 100%;
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .section-title {
+    font-size: clamp(1.5rem, 7vw, 2rem);
+    overflow-wrap: anywhere;
+  }
+
+  .section-subtitle {
+    font-size: 0.92rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2rem, 9vw, 2.8rem);
+    overflow-wrap: anywhere;
+  }
+
+  .hero-lead {
+    font-size: 0.94rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions > button {
+    width: 100%;
+  }
+
+  .hero-telemetry-card {
+    padding: 20px 16px;
+  }
+
+  .telemetry-row {
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .telemetry-key,
+  .telemetry-val {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .telemetry-key {
+    flex: 0 0 38%;
+    font-size: 0.68rem;
+  }
+
+  .telemetry-val {
+    flex: 1;
+    font-size: 0.8rem;
+  }
+
+  .summary-grid,
+  .conditions-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .summary-item,
+  .condition-card,
+  .journey-strip,
+  .report-cta-panel,
+  .terminal-launch-card {
+    min-width: 0;
+  }
+
+  .journey-strip {
+    padding: 18px 14px;
+  }
+
+  .journey-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .terminal-launch-card {
+    padding: 26px 16px;
+  }
+
+  .terminal-launch-card .case-pill,
+  .report-cta-panel .case-pill {
+    display: inline-block;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .terminal-topbar {
+    align-items: stretch;
+    padding: 12px;
+  }
+
+  .terminal-status-group,
+  .terminal-topbar-actions {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .terminal-topbar-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .terminal-topbar-actions > button,
+  .terminal-footer button {
+    min-width: 0;
+    white-space: normal;
+  }
+
+  .terminal-meta-strip {
+    align-items: flex-start;
+    padding: 12px 14px;
+  }
+
+  .stage-heading {
+    font-size: 1.05rem;
+    overflow-wrap: anywhere;
+  }
+
   .dialogue-pane,
   .reasoning-pane {
+    padding: 16px 12px;
+  }
+
+  .message-card {
+    padding: 12px;
+  }
+
+  .condition-card {
+    height: 350px;
+  }
+
+  .condition-card-heading {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 6px;
+    padding: 12px;
+  }
+
+  .condition-card-content {
+    padding: 16px 12px 10px;
+  }
+
+  .condition-card-content h4,
+  .condition-card-back h4 {
+    font-size: 0.98rem;
+  }
+
+  .condition-card-description,
+  .condition-back-summary {
+    font-size: 0.82rem;
+  }
+
+  .report-cta-panel {
+    align-items: stretch;
+    padding: 20px 16px;
+    gap: 18px;
+  }
+
+  .report-cta-panel > div {
+    flex: 1 1 100%;
+    max-width: 100% !important;
+  }
+
+  .report-cta-panel .btn-primary {
+    width: 100%;
+    white-space: normal;
+  }
+
+  .condition-operational-banner {
     padding: 14px;
   }
 
+  .report-topbar-inner {
+    align-items: stretch;
+    padding: 12px 16px;
+  }
+
+  .report-topbar-inner > div {
+    width: 100%;
+  }
+
+  .report-topbar-inner > button {
+    align-self: flex-start;
+  }
+
+  .report-layout {
+    gap: 18px;
+    padding: 18px 16px 64px;
+  }
+
+  .report-toc {
+    max-height: 220px;
+    padding: 12px;
+  }
+
+  .report-section-card {
+    padding: 18px 14px;
+    overflow-wrap: anywhere;
+  }
+
+  .report-section-card h2 {
+    flex-wrap: wrap;
+    font-size: 1.1rem;
+  }
+
+  .data-table {
+    min-width: 560px;
+  }
+
+  .evidence-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-block {
+    padding: 28px 0 100px;
+    overflow-wrap: anywhere;
+  }
+
+  .global-index-toggle {
+    right: 12px;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    padding: 9px 13px;
+  }
+
+  .terminal-topbar,
+  .terminal-footer {
+    padding: 12px;
+  }
+
   .section-header {
-    margin-bottom: 32px;
+    margin-bottom: 28px;
   }
 
   .hero-grid {
-    gap: 32px;
+    gap: 28px;
   }
 
   .brand-lockup {
@@ -1617,15 +1875,6 @@ button {
     font-size: 0.78rem;
   }
 
-  .case-pill {
-    font-size: 0.65rem;
-  }
-
-  .top-bar-inner {
-    gap: 8px;
-    min-height: 60px;
-  }
-
   .top-nav-actions {
     gap: 4px;
   }
@@ -1638,6 +1887,78 @@ button {
   .video-caption {
     align-items: flex-start;
     flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  .brand-lockup {
+    gap: 0;
+  }
+
+  .brand-divider,
+  .brand-lockup > .case-pill {
+    display: none;
+  }
+
+  .top-bar-inner {
+    gap: 8px;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .brand-mark {
+    gap: 7px;
+    font-size: 0.75rem;
+  }
+
+  .brand-logo {
+    width: 28px;
+    height: 28px;
+  }
+
+  .top-nav-actions > .btn-ghost {
+    gap: 4px;
+    padding: 6px;
+    font-size: 0.68rem;
+  }
+
+  .case-pill {
+    font-size: 0.64rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .hero-title {
+    font-size: 1.9rem;
+  }
+
+  .hero-guide-note {
+    padding: 11px 12px;
+    font-size: 0.82rem;
+  }
+
+  .top-nav-actions > .btn-ghost {
+    font-size: 0;
+  }
+
+  .top-nav-actions > .btn-ghost svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .condition-card {
+    height: 370px;
+  }
+
+  .global-index-panel {
+    right: 12px;
+    bottom: max(60px, calc(env(safe-area-inset-bottom) + 48px));
+    max-width: calc(100vw - 24px);
   }
 }
 
