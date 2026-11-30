@@ -8,6 +8,8 @@ Uma landing page interativa e responsiva que apresenta, passo a passo, o atendim
 
 Projeto desenvolvido por **Gabriel Carlos de Souza** como case demonstrativo de suporte técnico, documentação de incidentes e experiência web em React.
 
+**Landing Page:** https://suporteestudo.vercel.app/
+
 **Vídeo Explicativo:** https://vimeo.com/1251276822
 
 </div>
