@@ -2,7 +2,7 @@
 
 # NexaLog Case Study
 
-<img src="./src/assets/Vagalampada.png" alt="Logo Vagalampada" width="180" />
+<img src="./src/assets/CapaProjeto.png" alt="Logo Vagalampada" width="180" />
 
 Uma landing page interativa e responsiva que apresenta, passo a passo, o atendimento técnico do chamado fictício **INC-2026-0042** da NexaLog Soluções Administrativas.
 
