@@ -153,6 +153,6 @@ Mais recursos de acessibilidade e performance.
 
 Desenvolvido por **Gabriel Carlos de Souza** para o projeto avaliativo da **SCtec — SCTEC Aperfeiçoar: Suporte de TI [T1]**.
 
-**Breezelab** · **NexaLog** · **INC-2026-0042**
+**Breezelab** Studio
 
 </div>
