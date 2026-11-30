@@ -28,13 +28,13 @@ Todo o cenário utiliza dados fictícios. Horários, endereços, evidências e r
 
 ```text
 Apresentação
-   ↓
+     ↓
 Vídeo ilustrativo
-   ↓
+     ↓
 Resumo do chamado
-   ↓
+     ↓
 Atendimento interativo
-   ↓
+     ↓
 Relatório técnico completo
 ```
 
