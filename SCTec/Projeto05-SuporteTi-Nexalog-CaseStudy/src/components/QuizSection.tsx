@@ -20,9 +20,13 @@ import { drawQuizAttempt, QUIZ_ATTEMPT_SIZE } from '../utils/quizEngine';
 
 type QuizPhase = 'intro' | 'active' | 'summary';
 
+interface QuizSectionProps {
+  onReturnToCase: () => void;
+}
+
 const OPTION_LETTERS = ['A', 'B', 'C', 'D'] as const;
 
-export function QuizSection() {
+export function QuizSection({ onReturnToCase }: QuizSectionProps) {
   const [phase, setPhase] = useState<QuizPhase>('intro');
   const [attemptCount, setAttemptCount] = useState(0);
   const [seenIds, setSeenIds] = useState<string[]>([]);
@@ -46,6 +50,7 @@ export function QuizSection() {
     setIsConfirmed(false);
     setAnswers([]);
     setPhase('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const currentQuestion = questions[currentIndex];
@@ -165,6 +170,16 @@ export function QuizSection() {
               erros.
             </p>
 
+            <div className="quiz-rules">
+              <strong>Regras básicas</strong>
+              <ul>
+                <li>São apresentadas 10 questões, uma por vez.</li>
+                <li>Escolha uma única alternativa e confirme sua resposta.</li>
+                <li>Você verá o feedback e a fundamentação antes de avançar.</li>
+                <li>Ao final, poderá revisar o desempenho e as respostas.</li>
+              </ul>
+            </div>
+
             <div className="quiz-domains-preview">
               <span className="hero-tag">Atendimento Remoto</span>
               <span className="hero-tag">Atendimento Presencial</span>
@@ -173,14 +188,23 @@ export function QuizSection() {
               <span className="hero-tag">Escalonamento N0 → N3</span>
             </div>
 
-            <button
-              type="button"
-              className="btn-primary"
-              onClick={startNewAttempt}
-            >
-              Iniciar quiz ({QUIZ_ATTEMPT_SIZE} questões)
-              <ArrowRight size={16} aria-hidden="true" />
-            </button>
+            <div className="quiz-intro-actions">
+              <button
+                type="button"
+                className="btn-secondary"
+                onClick={onReturnToCase}
+              >
+                Voltar ao case
+              </button>
+              <button
+                type="button"
+                className="btn-primary"
+                onClick={startNewAttempt}
+              >
+                Iniciar quiz ({QUIZ_ATTEMPT_SIZE} questões)
+                <ArrowRight size={16} aria-hidden="true" />
+              </button>
+            </div>
           </div>
         )}
 
@@ -205,16 +229,6 @@ export function QuizSection() {
                   Tentativa #{attemptCount} · Acertos: {correctCount}
                 </span>
               </div>
-
-              <button
-                type="button"
-                className="btn-ghost"
-                onClick={startNewAttempt}
-                title="Sortear 10 novas questões"
-              >
-                <RefreshCw size={14} aria-hidden="true" />
-                Sortear novas 10
-              </button>
             </div>
 
             <div className="progress-track" aria-hidden="true">
@@ -261,6 +275,7 @@ export function QuizSection() {
                       className={`quiz-option-btn ${stateClass}`}
                       onClick={() => setSelectedOption(opt.id)}
                     >
+                      <span className="quiz-option-radio" aria-hidden="true" />
                       <span className="quiz-option-letter">
                         {OPTION_LETTERS[idx]}
                       </span>
@@ -352,14 +367,6 @@ export function QuizSection() {
                 </span>
               </div>
 
-              <button
-                type="button"
-                className="btn-primary"
-                onClick={startNewAttempt}
-              >
-                <RefreshCw size={15} aria-hidden="true" />
-                Nova tentativa (10 novas questões)
-              </button>
             </div>
 
             <div className="quiz-summary-grid">
@@ -439,6 +446,24 @@ export function QuizSection() {
                   );
                 })}
               </div>
+            </div>
+
+            <div className="quiz-final-actions">
+              <button
+                type="button"
+                className="btn-secondary"
+                onClick={onReturnToCase}
+              >
+                Voltar ao case
+              </button>
+              <button
+                type="button"
+                className="btn-primary"
+                onClick={startNewAttempt}
+              >
+                <RefreshCw size={15} aria-hidden="true" />
+                Sortear novas 10
+              </button>
             </div>
           </div>
         )}
