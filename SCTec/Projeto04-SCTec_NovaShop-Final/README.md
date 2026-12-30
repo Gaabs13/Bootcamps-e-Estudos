@@ -6,6 +6,11 @@
 
 Loja virtual demonstrativa desenvolvida em React para demonstração acadêmica do Módulo 02 do SCTec.
 O projeto apresenta um catálogo integrado a uma API local, busca de produtos, detalhes, carrinho compartilhado e checkout fictício. Nenhum pagamento real é processado e os dados do cartão não são armazenados, o objetivo é demonstrar em prática como aplicar os conhecimentos estudados em React, num case de aplicação real.
+
+- Vídeo explicativo: https://vimeo.com/1241979984
+- Trello: https://trello.com/b/AVDVzMK7/projeto-avaliativo-novashop
+- Vercel: https://novashopfinal.vercel.app/produtos
+  
 </div>
 
 <div align="center">
@@ -147,7 +152,4 @@ Desenvolvido para a atividade avaliativa da **SCtec** por Gabriel Carlos de Souz
 
 </div>
 
-- Vídeo explicativo: https://vimeo.com/1241979984
-- Trello: https://trello.com/b/AVDVzMK7/projeto-avaliativo-novashop
-- Vercel: https://novashopfinal.vercel.app/produtos
 
