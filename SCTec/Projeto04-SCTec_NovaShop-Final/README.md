@@ -19,20 +19,24 @@ O projeto apresenta um catálogo integrado a uma API local, busca de produtos, d
   
 </div>
 
-- Catálogo responsivo com busca por nome, categoria e descrição;
-- Cinco produtos exclusivos para cada estilo de vida (gamer, corporate e cotidiano);
-- Busca, estilo de vida, categoria e ordenação de preço sincronizados com a URL; busca com debounce;
-- Tema claro/escuro, com preferência salva no navegador e tema escuro como padrão;
-- Atalho flutuante do carrinho no canto inferior direito, com quantidade de itens e acesso em todas as páginas;
-- Abertura cinematográfica com carrossel automático de cinco vídeos Pexels, cenas por perfil e navegação manual;
-- Landing page com destaques em trilho horizontal e coleções por estilo de vida (gamer, corporate e cotidiano);
-- Interface disponível em português, inglês e espanhol pelo seletor de idioma;
-- Detalhes carregados por identificador a partir da API;
-- Carrinho compartilhado entre páginas, com quantidades limitadas ao estoque, remoção pelo card ou ao reduzir a quantidade a zero e opção para limpar o carrinho;
-- Resumo do pedido e proteção da rota de pagamento quando o carrinho está vazio;
-- Checkout de demonstração com validação de titular, cartão, validade e CVV;
-- Simulação assíncrona de aprovação e recusa, mantendo o carrinho na falha e limpando-o no sucesso;
-- Estados de carregamento, erro, catálogo vazio, busca sem resultados e rota 404.
+<div align="center">
+  
+ Catálogo responsivo com busca por nome, categoria e descrição;
+ Cinco produtos exclusivos para cada estilo de vida (gamer, corporate e cotidiano);
+ Busca, estilo de vida, categoria e ordenação de preço sincronizados com a URL; busca com debounce;
+ Tema claro/escuro, com preferência salva no navegador e tema escuro como padrão;
+ Atalho flutuante do carrinho no canto inferior direito, com quantidade de itens e acesso em todas as páginas;
+ Abertura cinematográfica com carrossel automático de cinco vídeos Pexels, cenas por perfil e navegação manual;
+ Landing page com destaques em trilho horizontal e coleções por estilo de vida (gamer, corporate e cotidiano);
+ Interface disponível em português, inglês e espanhol pelo seletor de idioma;
+ Detalhes carregados por identificador a partir da API;
+ Carrinho compartilhado entre páginas, com quantidades limitadas ao estoque, remoção pelo card ou ao reduzir a quantidade a zero e opção   para limpar o carrinho;
+ Resumo do pedido e proteção da rota de pagamento quando o carrinho está vazio;
+ Checkout de demonstração com validação de titular, cartão, validade e CVV;
+ Simulação assíncrona de aprovação e recusa, mantendo o carrinho na falha e limpando-o no sucesso;
+ Estados de carregamento, erro, catálogo vazio, busca sem resultados e rota 404.
+
+</div>
 
 <div align="center">
 
